@@ -1,0 +1,1 @@
+{"author":"Ian Felipe Ferreira Evangelista","description":"Landing page Disney+ - Projeto 4 EBAC","devDependencies":{"gulp":"^4.0.2","gulp-imagemin":"^7.1.0","gulp-sass":"^5.1.0","gulp-uglify":"^3.0.2","sass":"^1.69.5"},"keywords":[],"license":"ISC","main":"index.html","name":"projeto-4","scripts":{"build":"gulp","dev":"gulp watch"},"version":"1.0.0"}
